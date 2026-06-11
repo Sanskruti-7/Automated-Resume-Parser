@@ -1,17 +1,17 @@
 # Automated Resume Parser
 
-A Resume Parsing Web Application built using Flask, PDFPlumber, spaCy, and PostgreSQL.
+A web-based Resume Parser built using Flask, PDFPlumber, spaCy and PostgreSQL.
 
 ## Features
 
 - Upload PDF and DOCX resumes
-- Extract Name, Email, Phone
+- Extract Name, Email and Phone Number
 - Extract Skills
-- Extract Education
+- Extract Education Details
 - Extract LinkedIn and GitHub Profiles
 - Resume Scoring System
-- Store Candidate Data in PostgreSQL
-- Professional Bootstrap UI
+- PostgreSQL Database Integration
+- Responsive Bootstrap UI
 
 ## Technologies Used
 
@@ -20,14 +20,20 @@ A Resume Parsing Web Application built using Flask, PDFPlumber, spaCy, and Postg
 - PDFPlumber
 - spaCy
 - PostgreSQL
-- HTML
-- Bootstrap 5
+- HTML5
+- Bootstrap
 
 ## Screenshots
 
-(Add screenshots here)
+### Home Page
 
-## How to Run
+![Home Page](Screenshots/home.png)
+
+### Resume Analysis Result
+
+![Result Page](Screenshots/result.png)
+
+## Run Project
 
 ```bash
 pip install -r requirements.txt
